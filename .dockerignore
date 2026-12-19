@@ -1,0 +1,15 @@
+node_modules
+frontend/node_modules
+.venv
+backend/.venv
+venv
+.env
+backend/.env
+frontend/.env
+dist
+frontend/dist
+.git
+__pycache__
+**/__pycache__
+.pytest_cache
+*.pyc
